@@ -37,7 +37,7 @@ export default function Home() {
       )}
       <Text >{item.nome}</Text>
       <Text >Força: {item.forca}</Text>
-      <Text >Habilidades:</Text> <Text >{item.habilidade}</Text>
+      <Text>Habilidades: {item.habilidade}</Text>
     </View>
   );
 
